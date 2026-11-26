@@ -24,7 +24,7 @@ done
 command -v snixembed >/dev/null 2>&1 && start_once snixembed snixembed
 command -v parcellite >/dev/null 2>&1 && start_once parcellite parcellite
 
-# User autostart entries include Bitwarden and Nextcloud.
+# User autostart entries include Nextcloud.
 if command -v dex >/dev/null 2>&1; then
     dex --autostart --environment i3 --search-paths "$HOME/.config/autostart" >/dev/null 2>&1 &
 fi

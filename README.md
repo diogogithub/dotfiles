@@ -123,7 +123,7 @@ Enable the SSH agent in the Bitwarden desktop application. Select it for shell s
 
 The shell uses the native Linux socket at `~/.bitwarden-ssh-agent.sock`, or the Flatpak socket if Bitwarden is installed as a Flatpak. The socket only works while Bitwarden is running and its SSH agent is enabled.
 
-The i3 profile installs an autostart entry for Bitwarden. The launcher checks standard executable and AppImage locations. If an AppImage has a different location, use a stable symlink at `~/Applications/Bitwarden.AppImage`. Do not use a path under `/tmp/.mount_*`.
+The i3 profile starts Bitwarden directly through its launcher. The launcher checks standard executable and AppImage locations. If an AppImage has a different location, use a stable symlink at `~/Applications/Bitwarden.AppImage`. Do not use a path under `/tmp/.mount_*`.
 
 ## Local files and private data
 
